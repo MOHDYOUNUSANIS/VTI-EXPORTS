@@ -65,6 +65,12 @@ export function BrandStory() {
               <p>
                 We specialize in producing high-quality, fancy finish leathers tailored to the dynamic needs of global footwear, leather goods, saddlery, and accessories industries.
               </p>
+              <p>
+                Our manufacturing legacy is built on a foundation of selecting only the finest raw hides, which are then processed using state-of-the-art drumming, fleshing, shaving, and vacuum drying technologies. This ensures that every single square foot of finished leather meets international standards of tensile strength, grain uniformity, and color fastness. By combining age-old tanning expertise with modern chemical management, we achieve unique finishes that satisfy the stringent quality criteria of major European and American luxury brands.
+              </p>
+              <p>
+                From premium cow waxy, nubuck, softy, and milled variants to specialized goat oily suede and buffalo correct grain finishes, our versatile product line spans applications in fashion footwear, high-durability saddlery, premium apparel, and sophisticated upholstery. We remain committed to continuous innovation, upgrading our machinery regularly, and adopting cleaner manufacturing protocols, ensuring that we remain a trusted, long-term supply partner for global leather houses.
+              </p>
             </div>
 
             {/* Core Strengths & Infrastructure */}
